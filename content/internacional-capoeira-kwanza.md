@@ -1,6 +1,6 @@
 ---
 title: "Internacional Capoeira Kwanza 2026"
-description: "Retrospectiva do Internacional Capoeira Kwanza 2026 em Cotia (SP), com rodas, formatura e direção de Mestre Jaguara."
+description: "Retrospectiva do Internacional Capoeira Kwanza 2026 em Osasco e Cotia (SP), com aulas, rodas e formatura sob a direção de Mestre Jaguara."
 subtitle: "Tradição, formação e encontros que fortalecem nossa história."
 layout: "internacional-capoeira-kwanza"
 sharing_image: "/img/eventos/internacional-2026/retrospectiva-capa.webp"
@@ -15,10 +15,10 @@ feature_flags:
   demo_media: false
 evento:
   status: "completed"
-  local: "Cotia — São Paulo"
-  inicio: "2026-11-05"
+  local: "Osasco e Cotia — São Paulo"
+  inicio: "2026-11-03"
   fim: "2026-11-07"
-  periodo: "5 a 7 de novembro de 2026"
+  periodo: "3 a 7 de novembro de 2026"
   imagem: "/img/eventos/internacional-2026/retrospectiva-capa.webp"
   imagem_alt: "Capoeiristas abraçados no palco diante do público durante o encontro em Cotia."
   imagem_largura: 1600
@@ -366,6 +366,6 @@ formados_mestres:
       imagem: "/img/eventos/internacional-2026/raio_sol.png"
       descricao: "Registro de Monitora Raio de Sol no evento."
 ---
-Entre 5 e 7 de novembro de 2026, o Internacional Capoeira Kwanza reuniu capoeiristas em Cotia, São Paulo, sob a direção de Mestre Jaguara. O encontro, realizado pelo Ponto de Cultura Capoeira Kwanza, valorizou a cultura da capoeira e abriu espaço para formação, troca de conhecimentos e convivência.
+Entre 3 e 7 de novembro de 2026, o Internacional Capoeira Kwanza reuniu capoeiristas em Osasco e Cotia, São Paulo, sob a direção de Mestre Jaguara. O encontro, realizado pelo Ponto de Cultura Capoeira Kwanza, valorizou a cultura da capoeira e abriu espaço para formação, troca de conhecimentos e convivência.
 
-A programação incluiu workshop em 5 de novembro, cerimônia em 6 de novembro e batizado e troca de cordas em 7 de novembro.
+A programação da semana do evento incluiu aulas de capoeira nos dias 3 e 5 de novembro no Ponto de Cultura Popular Vem Aprender, em Osasco (SP), e workshop no dia 5 em Cotia (SP). No dia 6 houve a cerimônia e, no dia 7, roda de capoeira na praça, batizado e troca de cordas.

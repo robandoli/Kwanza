@@ -1,6 +1,6 @@
 ---
 title: "International Capoeira Kwanza 2026"
-description: "A retrospective of International Capoeira Kwanza 2026 in Cotia, São Paulo, featuring rodas and graduation under the direction of Mestre Jaguara."
+description: "A retrospective of International Capoeira Kwanza 2026 in Osasco and Cotia, São Paulo, featuring classes, rodas, and graduation under the direction of Mestre Jaguara."
 subtitle: "Tradition, learning, and encounters that strengthen our story."
 layout: "internacional-capoeira-kwanza"
 sharing_image: "/img/eventos/internacional-2026/retrospectiva-capa.webp"
@@ -15,10 +15,10 @@ feature_flags:
   demo_media: false
 evento:
   status: "completed"
-  local: "Cotia — São Paulo, Brazil"
-  inicio: "2026-11-05"
+  local: "Osasco and Cotia — São Paulo, Brazil"
+  inicio: "2026-11-03"
   fim: "2026-11-07"
-  periodo: "November 5–7, 2026"
+  periodo: "November 3–7, 2026"
   imagem: "/img/eventos/internacional-2026/retrospectiva-capa.webp"
   imagem_alt: "Capoeiristas with their arms around one another on stage before an audience during the gathering in Cotia."
   imagem_largura: 1600
@@ -366,6 +366,6 @@ formados_mestres:
       imagem: "/img/eventos/internacional-2026/raio_sol.png"
       descricao: "Image of Monitora Raio de Sol for the event."
 ---
-From November 5 to 7, 2026, International Capoeira Kwanza brought capoeiristas together in Cotia, São Paulo, under the direction of Mestre Jaguara. Organized by the Capoeira Kwanza Ponto de Cultura, the gathering celebrated capoeira culture and created space for learning, sharing knowledge, and community.
+From November 3 to 7, 2026, International Capoeira Kwanza brought capoeiristas together in Osasco and Cotia, São Paulo, under the direction of Mestre Jaguara. Organized by the Capoeira Kwanza Ponto de Cultura, the gathering celebrated capoeira culture and created space for learning, sharing knowledge, and community.
 
-The program included a workshop on November 5, a ceremony on November 6, and a batizado and cord exchange on November 7.
+The event week's program included capoeira classes on November 3 and 5 at Ponto de Cultura Popular Vem Aprender in Osasco, São Paulo, and a workshop on November 5 in Cotia, São Paulo. A ceremony took place on November 6, followed by a capoeira roda in the square, batizado, and cord exchange on November 7.
